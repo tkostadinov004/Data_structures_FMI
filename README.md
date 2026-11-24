@@ -15,3 +15,4 @@
 - **Седмица 3** - [тук](https://leetcode.com/problem-list/02rjmhns/)
 - **Седмици 4 и 5** - [тук](https://leetcode.com/problem-list/0nk4kbqm/)
 - **Седмица 7** - [тук](https://leetcode.com/problem-list/00qnxg7r/)
+- **Седмица 8** - [тук](https://leetcode.com/problem-list/0731p85h/)
