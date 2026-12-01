@@ -9,7 +9,8 @@
 - **Тема 5** - Приложения на стек и опашка. Обратен полски запис. Пресмятане на израз в обратен полски запис. Генериране на обратен полски запис от инфиксен запис (shunting yard algorithm). 
 - **Тема 6** - Хеш функции. Хеш таблици. Колизии. Методи за справяне с колизии - separate chaining и linear probing.
 - **Тема 7** - Подготовка за контролно 1.
-
+- **Тема 8** - Дървета. Двоични дървета. Двоични дървета за търсене.
+  
 ## Задачи
 - **Седмица 1** - [тук](https://leetcode.com/problem-list/0o2tbwgv/)
 - **Седмица 2** - [тук](https://leetcode.com/problem-list/0mz08c3j/)
@@ -17,3 +18,4 @@
 - **Седмици 4 и 5** - [тук](https://leetcode.com/problem-list/0nk4kbqm/)
 - **Седмица 7** - [тук](https://leetcode.com/problem-list/00qnxg7r/)
 - **Седмица 8** - [тук](https://leetcode.com/problem-list/0731p85h/)
+- **Седмица 9** - [тук](https://leetcode.com/problem-list/0lb5i20c/)
